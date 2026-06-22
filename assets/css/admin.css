@@ -1,0 +1,172 @@
+/* Drinko Crawler — Admin UI */
+
+.drinko-wrap { max-width: 1200px; }
+.drinko-wrap h1 { margin-bottom: 20px; }
+
+/* Stats */
+.drinko-stats {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+.stat-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 14px 24px;
+    text-align: center;
+    min-width: 100px;
+}
+.stat-num {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+}
+.stat-label {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+.stat-novo       .stat-num { color: #1d8348; }
+.stat-preco      .stat-num { color: #b7770d; }
+.stat-importado  .stat-num { color: #1a5276; }
+.stat-ignorado   .stat-num { color: #888;    }
+
+/* Panel */
+.drinko-panel {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+.drinko-panel h2 { margin-top: 0; }
+
+/* Form */
+.drinko-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+.drinko-form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    font-weight: 600;
+    color: #444;
+    gap: 4px;
+}
+.drinko-form select,
+.drinko-form input[type="number"],
+.drinko-form input[type="url"] {
+    height: 32px;
+    padding: 0 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Progress */
+.dc-progress-bar {
+    height: 6px;
+    background: #eee;
+    border-radius: 3px;
+    margin: 12px 0 6px;
+    overflow: hidden;
+}
+.dc-progress-bar #dc-bar {
+    height: 100%;
+    background: #2271b1;
+    width: 0%;
+    transition: width .3s;
+    border-radius: 3px;
+}
+#dc-status { font-size: 13px; color: #555; margin: 0 0 8px; }
+
+/* Log */
+.drinko-log {
+    font-family: monospace;
+    font-size: 12px;
+    background: #1e1e1e;
+    color: #d4d4d4;
+    border-radius: 6px;
+    padding: 12px 14px;
+    max-height: 280px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    display: none;
+}
+.drinko-log.active { display: block; }
+
+/* Filters */
+.drinko-filters {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+.drinko-filters a {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    background: #f0f0f0;
+    color: #333;
+    text-decoration: none;
+}
+.drinko-filters a.active,
+.drinko-filters a:hover { background: #2271b1; color: #fff; }
+
+/* Table */
+.drinko-table { font-size: 13px; }
+.drinko-table th { font-size: 12px; }
+
+/* Loja badge */
+.dc-loja {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+.dc-loja-wine      { background: #d5e8d4; color: #2d6a2d; }
+.dc-loja-evino     { background: #dae8fc; color: #1a5276; }
+.dc-loja-carrefour { background: #fff2cc; color: #7d5800; }
+.dc-loja-decanter  { background: #f8cecc; color: #8b1a1a; }
+
+/* Status badge */
+.dc-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+.dc-badge-novo        { background: #d5f5e3; color: #1d8348; }
+.dc-badge-preco_mudou { background: #fef9e7; color: #b7770d; }
+.dc-badge-importado   { background: #d6eaf8; color: #1a5276; }
+.dc-badge-ignorado    { background: #f0f0f0; color: #888;    }
+
+/* Preço diff */
+.preco-caiu  { color: #1d8348; font-weight: 600; }
+.preco-subiu { color: #c0392b; font-weight: 600; }
+
+/* Actions */
+.dc-actions { white-space: nowrap; }
+.dc-actions .button { margin-right: 4px; }
+
+/* Row status highlight */
+.status-novo        td:first-child { border-left: 3px solid #27ae60; }
+.status-preco_mudou td:first-child { border-left: 3px solid #f39c12; }
+.status-importado   td:first-child { border-left: 3px solid #2980b9; }
+
+#dc-result-msg { font-size: 13px; }
+.dc-msg-ok  { color: #1d8348; }
+.dc-msg-err { color: #c0392b; }
